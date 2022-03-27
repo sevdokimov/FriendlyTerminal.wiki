@@ -35,6 +35,6 @@
 ```
 
 #### File Manager (Ctrl+O)
-<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/file-browser.gif" height="575">
+<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/file-browser.gif" width="895" height="575">
 
 ***
