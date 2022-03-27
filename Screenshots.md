@@ -11,7 +11,7 @@
 ```
  
 #### Command history (Ctrl+R)
-<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/command-history.gif" width="956" height="401">
+<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/command-history.gif" width="890" height="401">
  
 ```
 
@@ -23,7 +23,7 @@
 ```
 
 #### Completion command tail from the history (Ctrl+Shift+Space)
-<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/completion-from-history.gif" width="956" height="273">
+<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/completion-from-history.gif" width="890" height="273">
  
 ```
 
@@ -36,3 +36,5 @@
 
 #### File Manager (Ctrl+O)
 <img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/file-browser.gif" height="575">
+
+***
