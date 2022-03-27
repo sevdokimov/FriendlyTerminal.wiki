@@ -1,5 +1,6 @@
 ### Command completion
-![](https://github.com/sevdokimov/FriendlyTerminal/blob/scr/images/command-completion-du.gif=956x335)
+<img src="">
+![](https://github.com/sevdokimov/FriendlyTerminal/blob/scr/images/command-completion-du.gif)
 
 #### Command history
-![](https://github.com/sevdokimov/FriendlyTerminal/blob/scr/images/command-history.gif=956x335)
+![](https://github.com/sevdokimov/FriendlyTerminal/blob/scr/images/command-history.gif)
