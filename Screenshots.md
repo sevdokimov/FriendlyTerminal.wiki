@@ -22,7 +22,7 @@
 
 ```
 
-#### Completion command tail from history (Ctrl+Shift+Space)
+#### Completion command tail from the history (Ctrl+Shift+Space)
 <img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/completion-from-history.gif" width="956" height="273">
  
 ```
@@ -35,4 +35,4 @@
 ```
 
 #### File Manager (Ctrl+O)
-<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/file-browser.gif" width="1125" height="575">
+<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/scr/images/file-browser.gif" height="575">
