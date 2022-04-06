@@ -23,7 +23,7 @@
 ```
 
 #### Completion command tail from the history (Ctrl+Shift+Space)
-<img src="https://myregexp.com/mh/img/fterminal/completion-from-history.gif" width="890" height="273">
+<img src="https://github.com/sevdokimov/FriendlyTerminal/raw/main/images/completion-from-history.gif" width="890" height="273">
  
 ```
 
